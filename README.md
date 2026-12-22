@@ -8,6 +8,19 @@ Busco vaga júnior ou estágio em cibersegurança e segurança da informação: 
 - LinkedIn: https://www.linkedin.com/in/pedro-henrique-ferrante-prado-128123230/
 - Contato e currículo em PDF: https://ferranteabc.github.io/meu-portfolio/#contato
 
+## Em destaque: Merreca
+
+App Android de controle de gastos, offline e com banco cifrado. Projeto pessoal, desenvolvido com apoio de IA (Claude Code).
+
+**Em breve na Google Play.** Hoje roda como APK no Android, em uso diário.
+
+- **O que faz:** contas e cartões com fatura e parcelas, limites por categoria, gastos fixos, agenda de boletos com lembretes, relatórios e widget na tela inicial.
+- **Como foi construído:** React Native, Expo e TypeScript, SQLite com migrações versionadas e um módulo nativo em Kotlin que lança compras a partir dos avisos de apps de banco, com a permissão do usuário.
+- **Assistente por texto:** entende "uber 27" ou "tênis 600 em 3x" com um interpretador de regras próprio, sem API nem modelo de IA pago.
+- **Segurança:** SQLCipher com chave no Android Keystore, backup em AES-256-GCM, biometria ou PIN e modelo de ameaças STRIDE com 16 ameaças.
+
+[Ver o código e o modelo de ameaças](https://github.com/FerranteAbc/merreca)
+
 ## O que está documentado aqui
 
 Todos os testes foram feitos em laboratório próprio, em ambiente de homologação da faculdade ou em plataformas de CTF. Cada repositório tem comandos, evidências e write-ups.
